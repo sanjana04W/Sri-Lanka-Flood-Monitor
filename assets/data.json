@@ -1,0 +1,21 @@
+{
+  "last_update": "2025-11-30T09:30:00Z",
+  "incidents": [
+    {
+      "id": 1,
+      "location": "Kegalle",
+      "severity": "High",
+      "lat": 7.25,
+      "lng": 80.35,
+      "description": "River overflow"
+    },
+    {
+      "id": 2,
+      "location": "Colombo",
+      "severity": "Medium",
+      "lat": 6.93,
+      "lng": 79.85,
+      "description": "Urban flooding"
+    }
+  ]
+}
